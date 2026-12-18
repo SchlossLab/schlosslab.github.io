@@ -4,17 +4,17 @@ year: 2026
 order: 2
 authors: Westcott SL, Johnson G Jr, Schloss PD
 journal: Microbiology Resource Announcements
-volume:
-issue:
-pages:
+volume: 15
+issue: 11
+pages: e0083926
 doi: 10.1128/mra.00839-26
 PMID: 42808722
-PMCID: 
+PMCID: PMC13757383
 preprint: 
 google_scholar:
-github:
+github: 
 data: https://github.com/mothur/strollur
 labbies: [ schloss ]
-media:
+media: 
 section: tool
 ---
